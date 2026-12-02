@@ -104,7 +104,7 @@ Photos live in `public/images/` (`hero.jpg` and `products/<slug>-1.jpg`), croppe
 
 ## Deploy
 
-Live demo: _add your Vercel URL here after the first deploy_
+Live demo: https://dukadigitalke.vercel.app/
 
 The repo includes `vercel.json` (single-page-app rewrite so `/product/...` and `/checkout/...` links work on refresh, plus cache headers) and a GitHub Actions workflow that builds on every push.
 
@@ -135,29 +135,3 @@ Not tested: real phones, Safari and Firefox, screen readers (VoiceOver, TalkBack
 ## Photo credits
 
 Photos are from [Unsplash](https://unsplash.com) and used under the [Unsplash License](https://unsplash.com/license). Thanks to the photographers:
-
-| Used for | Photographer (Unsplash) | Photo |
-| --- | --- | --- |
-| Hero | Look Studio | [3X996UkCFB8](https://unsplash.com/photos/3X996UkCFB8) |
-| Woven Market Bag | Tamaki Kato | [7croK2-BiVQ](https://unsplash.com/photos/7croK2-BiVQ) |
-| Graphic Baby Tee | Michael Kyule | [KU9_66FzOGU](https://unsplash.com/photos/KU9_66FzOGU) |
-| Puff Sleeve Linen Dress | Lance Reis | [3PPi3lZnq3s](https://unsplash.com/photos/3PPi3lZnq3s) |
-| Linen Shirt Dress | Mohsen Ameri | [o_35WZTGvtU](https://unsplash.com/photos/o_35WZTGvtU) |
-| Structured Blazer | Ola Szkolda | [m3bGCKMqDhM](https://unsplash.com/photos/m3bGCKMqDhM) |
-| Oversized Shirt | tr-ng-tuy-t-ly | [rvYAJd7ZpPo](https://unsplash.com/photos/rvYAJd7ZpPo) |
-| Midi Slip Skirt | Liviu Boldis | [myWZQ5FHn9k](https://unsplash.com/photos/myWZQ5FHn9k) |
-| Ribbed Knit Top | Brunxs | [7V9YalsQYA4](https://unsplash.com/photos/7V9YalsQYA4) |
-| Canvas Tote | Tereza Ruba | [TK-rrTgYqzo](https://unsplash.com/photos/TK-rrTgYqzo) |
-| Wide Leg Trousers | Shyngyskhan Tatubayev | [RR4RmQ-3cp0](https://unsplash.com/photos/RR4RmQ-3cp0) |
-| Cotton Tee | Avtar Singh | [8ACmRoleM24](https://unsplash.com/photos/8ACmRoleM24) |
-| Linen Wrap Dress | Jeffery Erhunse | [mPHPraJk-eA](https://unsplash.com/photos/mPHPraJk-eA) |
-
-The photos show different garments than the demo product names in some cases, so product names, colours and descriptions were adjusted to match what is visible. Photographer names come from the downloaded file names, so check them on each photo page.
-
-## Limitations
-
-Demo data only, simulated latency for skeletons, stock is per size and shared across colours, the order reference is a per-device counter (a real backend must issue unique references), and the cart lives in `localStorage` for 7 days.
-
-## License
-
-MIT for the code. Demo product names, prices and contact details are fictional.
